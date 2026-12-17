@@ -21,3 +21,6 @@ The bingo page embeds the rotating signage in a responsive 16:9 iframe. Its URL 
 
 ## v0.4 — Navigation
 Primary navigation is Home, About, Monday Night Bingo, Events, News, Hall Rental, Contact, More. More uses native details/summary and includes secondary pages. Six new local pages provide interim links to legacy resources; replace those links and migrate content before retiring the old site. The existing bingo display and artwork are unchanged.
+
+## v0.5 — Bingo schedule
+The bingo page retains the existing live display and adds the standard 26-game paytable. `bingo/schedule.html` is a standalone, scrollable phone view with optional browser fullscreen support. Edit `data/bingo.json` for shared schedule changes; static HTML fallback remains available if fetching fails (update the fallback for offline changes). Pattern diagrams are illustrative pending house-rule verification; individual game times are not specified on the source sheet. Live progressive amounts remain in the existing signage feed.
