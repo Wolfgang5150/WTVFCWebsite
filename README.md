@@ -61,3 +61,6 @@ Python 3.10+ standard library only. Run `python tools/collect_news.py` hourly fr
 
 ## v0.15 — Compact banners and news presentation
 Shared subpage banners reduced; publication and incident dates shown MM-DD-YYYY, muted metadata, editorial paraphrases and original article links. Calls panel uses a three-column grid on both pages; public source link removed (original backend still unknown). Existing GitHub Actions and review workflow unchanged. Store approved preview text in news-config/editorial.json; never copy article bodies.
+
+## v0.16
+Moved the News monthly calls panel into the title banner; compact three-column design, full-width news stream, MM/DD/YYYY article dates and lighter gray metadata. Call Statistics page and automation unchanged.

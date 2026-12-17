@@ -2,3 +2,16 @@
 
 /* v0.15: muted metadata, editorial previews and compact article links */
 .news-item .news-meta{color:#666;font-size:12px;font-weight:400}.news-item .news-preview{font-size:14px;line-height:1.45;color:#302a25;margin:6px 0 7px}.news-item .news-read{min-height:28px;padding:5px 10px;font-size:10px;margin-top:4px;align-self:auto}.news-item{padding:12px 0}.news-layout .calls-card{margin-top:0}@media(max-width:760px){.news-item .news-read{min-height:36px}}
+
+/* v0.16: compact calls summary in news title banner */
+.news-layout{grid-template-columns:minmax(0,1fr)}
+.news-banner-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,365px);align-items:center;gap:24px}
+.news-banner-title>p:last-child{font:400 19px/1.25 var(--display);margin:7px 0 0}
+.news-page-banner .calls-banner-card{background:linear-gradient(130deg,#fffdf7,#e9ddc6);color:#241d18;border:4px double #c6b89e;border-radius:12px;box-shadow:0 4px 12px #26000099;padding:6px 9px}
+.calls-banner-card .calls-heading{background:none;color:#850c17;border-bottom:1px solid #cfc1a9;padding:0 2px 3px}
+.calls-banner-card .calls-heading h2{font:700 17px/1.15 var(--display);color:#850c17;margin:0}
+.calls-banner-card .calls-body{padding:0}.calls-banner-card .calls-total{background:none;border:0;border-bottom:1px solid #cfc1a9;border-radius:0;padding:2px;margin:0 0 4px;font-size:12px}.calls-banner-card .calls-total strong{font:700 20px/1.1 var(--body)}
+.calls-banner-card .calls-chart{gap:2px 5px}.calls-banner-card .calls-row{background:none;border:0;border-radius:0;padding:1px 2px;gap:1px 3px;font-size:11px;line-height:1.1}.calls-banner-card .calls-row>strong{font-size:12px}.calls-banner-card .calls-track{height:3px}
+.calls-banner-card .calls-meta{margin-top:4px;padding-top:3px}.page-banner .calls-banner-card .calls-meta p:last-child{font:400 10px/1.2 var(--body);margin:0;color:#655b51}
+.news-item .news-meta{color:#767676;font-weight:400}
+@media(max-width:760px){.news-banner-layout{grid-template-columns:1fr;gap:12px}.news-banner-title>p:last-child{font-size:16px}.news-page-banner .calls-banner-card{width:100%;max-width:420px}}
