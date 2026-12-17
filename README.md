@@ -28,8 +28,8 @@ The bingo page retains the existing live display and adds the standard 26-game p
 ## v0.6
 Compact bingo schedule and admission card in red banner; play order on left, live display and patterns on right. Mobile stacks sections. Version labels simplified; preview noindex retained. Pattern definitions and payouts unchanged.
 
-## v0.8
+## v0.10
 Clarifies admission coverage and separately purchased cards in the bingo banner and standalone schedule. All existing game payouts, patterns and live display retained.
 
-## v0.9
+## v0.10
 Compact bingo header: explicit scoped typography, reduced row spacing and smaller admission notes. Intermission remains in the paytable.
