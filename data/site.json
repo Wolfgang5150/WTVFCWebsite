@@ -1,12 +1,12 @@
 {
-  "version": "0.10",
+  "version": "0.12",
   "development": true,
   "organization": "Washington Township Volunteer Fire Company",
   "station": "42",
   "hero": {
-    "eyebrow": "Station 42 \u2022 Belle Vernon, Pennsylvania",
-    "headline": "Welcome to the\nWashington Township\nVolunteer Fire Company",
-    "description": "Proudly serving our community with volunteer service, dedication, and a tradition of safety.",
+    "eyebrow": "Station 42 • Belle Vernon, Pennsylvania",
+    "headline": "Proud to Serve.\nReady to Respond.",
+    "description": "Neighbors helping neighbors. Dedicated to our community.",
     "image": "hero-station.webp"
   },
   "cards": [
@@ -19,7 +19,7 @@
     },
     {
       "title": "Upcoming Events",
-      "description": "See what\u2019s happening at the fire company and in our community.",
+      "description": "See what’s happening at the fire company and in our community.",
       "image": "events.webp",
       "link": "events/",
       "button": "View events"
@@ -53,6 +53,6 @@
       "button": "Read news"
     }
   ],
-  "mission": "Volunteer Service \u2022 Community Safety \u2022 Tradition of Excellence",
+  "mission": "Volunteer Service • Community Safety • Tradition of Excellence",
   "bingoDisplayUrl": "https://wolfgang5150.github.io/WTVFCDigitalSign/"
 }

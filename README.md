@@ -33,3 +33,9 @@ Clarifies admission coverage and separately purchased cards in the bingo banner 
 
 ## v0.10
 Compact bingo header: explicit scoped typography, reduced row spacing and smaller admission notes. Intermission remains in the paytable.
+
+## v0.11
+Reduced Bingo banner padding and title spacing. Independent diamond-plate divider above the navigation on every standard page; existing footer plate retained. Admission price emphasis preserved.
+
+## v0.12
+Shortened the homepage hero headline and supporting copy in both static HTML and centralized site.json. All other layouts retained.

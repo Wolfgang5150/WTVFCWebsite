@@ -20,3 +20,11 @@
 .page-banner .bingo-summary .admission-details {padding:0 2px; font:11px/13px Arial,Helvetica,sans-serif;}
 .page-banner .bingo-summary .admission-details p, .page-banner .bingo-summary .admission-details p:last-child {font:inherit; margin:0; padding:0;}
 .page-banner .bingo-summary .admission-details p + p {margin-top:2px;}
+
+/* v0.11: reduce banner height without shrinking the information card */
+.page-banner.bingo-page-banner{padding:12px 0;}
+.bingo-page-banner .bingo-banner-title .eyebrow{margin:0 0 6px;line-height:1.25;}
+.bingo-page-banner .bingo-banner-title>p:last-child{margin:6px 0 0;line-height:1.2;}
+.bingo-page-banner .bingo-summary .summary-admission.priority{font-size:13px;line-height:16px;padding:2px 2px 4px;}
+.bingo-page-banner .bingo-summary .summary-admission.priority b{font-size:16px;}
+@media(max-width:900px){.bingo-page-banner .bingo-banner-layout{gap:10px;}.bingo-page-banner .bingo-banner-title>p:last-child{font-size:18px;}.bingo-page-banner .bingo-summary{max-width:420px;}}
