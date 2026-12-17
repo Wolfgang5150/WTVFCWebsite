@@ -1,9 +1,9 @@
-# WTVFC Website v0.24
+# WTVFC Website v0.25
 
 A complete static, portable development release for Station 42. No build step, package manager, external CDN, proprietary runtime, or API credentials required.
 
 ## Deploy
-Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.24 - Winter holiday hero`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
+Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.25 - Correct winter hero flagpole`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
 
 ## Editing
 `data/site.json` holds the homepage hero, six feature cards, mission line and release version. Edit text and commit. Images are relative filenames in `assets/images/`; card links are relative internal paths. To add a card, copy a JSON card object and change its fields. The static HTML is a fallback for disabled JavaScript or unavailable JSON; update the matching static text if you need both versions to be identical. Subpage content lives in each page's `index.html`. Shared styling is in `css/site.css`; shared behaviors and JSON loading are in `js/site.js`. The shared header/footer markup is duplicated in each static page to remain usable without JS.
@@ -83,3 +83,6 @@ Removed the decorative horizontal highlight above the gold title on all screen s
 
 ## v0.24 — Winter holiday hero
 Replaced homepage hero with the approved AI-generated winter holiday artwork, based on the supplied firehouse reference. Optimized local WebP (1672 × 941), with matching static HTML and data/site.json. Retained the prior hero-station.webp for seasonal switching; update both the JSON image and static HTML image attributes when changing the hero. No other layout or content changes.
+
+## v0.25 — Winter hero flagpole repair
+Replaced the winter homepage artwork with the approved corrected third flagpole version. The revised asset uses a distinct filename to avoid stale cached artwork; the original nonwinter hero remains available. No layout changes.

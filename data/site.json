@@ -1,5 +1,5 @@
 {
-  "version": "0.24",
+  "version": "0.25",
   "development": true,
   "organization": "Washington Township Volunteer Fire Company",
   "station": "42",
@@ -7,7 +7,7 @@
     "eyebrow": "Station 42 \u2022 Belle Vernon, Pennsylvania",
     "headline": "Proud to Serve.\nReady to Respond.",
     "description": "Neighbors helping neighbors. Dedicated to our community.",
-    "image": "hero-station-winter.webp"
+    "image": "hero-station-winter-v2.webp"
   },
   "cards": [
     {
