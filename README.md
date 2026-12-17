@@ -1,9 +1,9 @@
-# WTVFC Website v0.4 — Navigation restructure
+# WTVFC Website v0.24
 
 A complete static, portable development release for Station 42. No build step, package manager, external CDN, proprietary runtime, or API credentials required.
 
 ## Deploy
-Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.4 - Navigation restructure`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
+Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.24 - Winter holiday hero`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
 
 ## Editing
 `data/site.json` holds the homepage hero, six feature cards, mission line and release version. Edit text and commit. Images are relative filenames in `assets/images/`; card links are relative internal paths. To add a card, copy a JSON card object and change its fields. The static HTML is a fallback for disabled JavaScript or unavailable JSON; update the matching static text if you need both versions to be identical. Subpage content lives in each page's `index.html`. Shared styling is in `css/site.css`; shared behaviors and JSON loading are in `js/site.js`. The shared header/footer markup is duplicated in each static page to remain usable without JS.
@@ -73,3 +73,13 @@ Removed More menu; retained former links in footer. Migrated About specification
 
 ### v0.21
 Hall cards now span the page, with details left and independent photo tour right (stacked on mobile). The six Social Hall photos are embedded in the HTML as a fallback; JavaScript enhances navigation and reads hall-photos.json. Cache-busted hall CSS/JS. Small Hall gallery awaits photographs.
+
+
+## v0.22 — Right-to-Know request form
+The revised, fillable PDF is included at `assets/documents/WTVFC-Right-to-Know-Request-Form.pdf`. The Right to Know page has local Download Form and View Form links. No legacy server or external form service is needed. The PDF contains the original form contact information and statutory references; verify these before official publication. No personal data is submitted to or stored by the site.
+
+## v0.23 — Masthead cleanup
+Removed the decorative horizontal highlight above the gold title on all screen sizes; retained masthead edges, gold lettering, social icons and diamond-plate navigation divider. Updated shared stylesheet cache key.
+
+## v0.24 — Winter holiday hero
+Replaced homepage hero with the approved AI-generated winter holiday artwork, based on the supplied firehouse reference. Optimized local WebP (1672 × 941), with matching static HTML and data/site.json. Retained the prior hero-station.webp for seasonal switching; update both the JSON image and static HTML image attributes when changing the hero. No other layout or content changes.
