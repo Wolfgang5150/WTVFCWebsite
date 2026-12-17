@@ -1,9 +1,9 @@
-# WTVFC Website v0.2 — Approved homepage build
+# WTVFC Website v0.4 — Navigation restructure
 
 A complete static, portable development release for Station 42. No build step, package manager, external CDN, proprietary runtime, or API credentials required.
 
 ## Deploy
-Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.2 - Approved homepage build`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
+Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.4 - Navigation restructure`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
 
 ## Editing
 `data/site.json` holds the homepage hero, six feature cards, mission line and release version. Edit text and commit. Images are relative filenames in `assets/images/`; card links are relative internal paths. To add a card, copy a JSON card object and change its fields. The static HTML is a fallback for disabled JavaScript or unavailable JSON; update the matching static text if you need both versions to be identical. Subpage content lives in each page's `index.html`. Shared styling is in `css/site.css`; shared behaviors and JSON loading are in `js/site.js`. The shared header/footer markup is duplicated in each static page to remain usable without JS.
@@ -18,3 +18,6 @@ All internal paths are relative; copy the entire root folder to any static hosti
 
 ## v0.3 – Bingo display integration
 The bingo page embeds the rotating signage in a responsive 16:9 iframe. Its URL is configurable as `bingoDisplayUrl` in `data/site.json`; the HTML also contains a default URL for static fallback. The initial URL is https://wolfgang5150.github.io/WTVFCDigitalSign/ (inferred from repository name; live availability and iframe permissions have not been verified). The full-display link opens the same URL in a separate tab. No signage files or settings are changed.
+
+## v0.4 — Navigation
+Primary navigation is Home, About, Monday Night Bingo, Events, News, Hall Rental, Contact, More. More uses native details/summary and includes secondary pages. Six new local pages provide interim links to legacy resources; replace those links and migrate content before retiring the old site. The existing bingo display and artwork are unchanged.
