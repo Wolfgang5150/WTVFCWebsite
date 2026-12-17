@@ -15,3 +15,6 @@ Concept crest and photography are AI-generated/cropped from the approved visual 
 
 ## Portability
 All internal paths are relative; copy the entire root folder to any static hosting service, whether at domain root or under a subdirectory. Keep file names and directory structure intact. At launch, review metadata, remove development labels and noindex tags, replace concept artwork, verify facts and configure HTTPS/domain/redirects.
+
+## v0.3 – Bingo display integration
+The bingo page embeds the rotating signage in a responsive 16:9 iframe. Its URL is configurable as `bingoDisplayUrl` in `data/site.json`; the HTML also contains a default URL for static fallback. The initial URL is https://wolfgang5150.github.io/WTVFCDigitalSign/ (inferred from repository name; live availability and iframe permissions have not been verified). The full-display link opens the same URL in a separate tab. No signage files or settings are changed.
