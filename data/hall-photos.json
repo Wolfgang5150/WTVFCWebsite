@@ -25,5 +25,30 @@
       "caption": "Social Hall entry and doors"
     }
   ],
-  "smallHall": []
+  "smallHall": [
+    {
+      "src": "../assets/images/hall/small-hall-1.webp",
+      "caption": "Small Hall interior"
+    },
+    {
+      "src": "../assets/images/hall/small-hall-2.webp",
+      "caption": "Small Hall wide view"
+    },
+    {
+      "src": "../assets/images/hall/small-hall-3.webp",
+      "caption": "Small Hall alternate angle"
+    },
+    {
+      "src": "../assets/images/hall/small-hall-4.webp",
+      "caption": "Small Hall restroom"
+    },
+    {
+      "src": "../assets/images/hall/small-hall-5.webp",
+      "caption": "Small Hall restroom alternate view"
+    },
+    {
+      "src": "../assets/images/hall/small-hall-6.webp",
+      "caption": "Small Hall kitchen"
+    }
+  ]
 }
