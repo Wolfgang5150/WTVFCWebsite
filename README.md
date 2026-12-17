@@ -70,3 +70,6 @@ Headlines no longer carry external-link arrows; Read More remains unchanged. Opt
 
 ## v0.19
 Removed More menu; retained former links in footer. Migrated About specifications and hall details. Calendar and inquiry embed use original public URLs. Google calendar interior styling is controlled by Google; public iCal endpoint could not be verified. Original apparatus photos are referenced remotely pending download; migrate locally before old server retirement. Hall gallery uses data/hall-photos.json (array of {"src":"../assets/images/photo.webp","caption":"Social hall"}); original gallery image URLs unavailable, so fallback link is shown. Facebook and X links supported by public evidence; X activity and Instagram destination not confirmed. Instagram omitted rather than linking to wrong department. Verify original leadership and capacity before launch.
+
+### v0.20
+Hall cards now span the page, with details left and independent photo tour right (stacked on mobile). The six Social Hall photos are embedded in the HTML as a fallback; JavaScript enhances navigation and reads hall-photos.json. Cache-busted hall CSS/JS. Small Hall gallery awaits photographs.
