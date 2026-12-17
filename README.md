@@ -58,3 +58,6 @@ Google Sheets is a reasonable future UI: use a private sheet with authorized edi
 
 ### Portability
 Python 3.10+ standard library only. Run `python tools/collect_news.py` hourly from cron or another scheduler, then publish the static site and updated data/news.json atomically; exclude `.github`, `tools`, `news-config`, and README from web root. Keep the previous JSON if a task fails. No browser RSS requests. Offline tests: `python -m unittest discover -s tools -p 'test_*.py'`. `--offline --as-of 2026-12-17` rebuilds seed data for reproducible testing, not a live fetch. Dates are publisher publication dates, date-only unless manually verified incident date supplied. Retention defaults: Station permanent, regional 30 days, state 60 days, pinned unless explicitly expired. News page progressively reveals more items, including Station archive. Existing monthly calls panel remains unchanged.
+
+## v0.15 — Compact banners and news presentation
+Shared subpage banners reduced; publication and incident dates shown MM-DD-YYYY, muted metadata, editorial paraphrases and original article links. Calls panel uses a three-column grid on both pages; public source link removed (original backend still unknown). Existing GitHub Actions and review workflow unchanged. Store approved preview text in news-config/editorial.json; never copy article bodies.
