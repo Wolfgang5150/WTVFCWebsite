@@ -1,9 +1,17 @@
-# WTVFC Website v0.1
+# WTVFC Website v0.2 — Approved homepage build
 
-Initial portable static website. Upload the contents of this directory (including `.nojekyll`) to the root of the main branch. GitHub Pages should publish from main / (root). No build step required. All internal paths are relative. A standard static server must support directory index files.
+A complete static, portable development release for Station 42. No build step, package manager, external CDN, proprietary runtime, or API credentials required.
 
-Development only: pages use noindex,nofollow; remove before official launch. The Station 42 SVG is an original temporary emblem, not the approved company logo. Section pages are placeholders pending approved content. The bingo schedule should be confirmed before production. The Live Bash Results link is an external integration, not a hosting dependency. `data/site.json` is reserved configuration metadata; it is not yet a live CMS. Version labels are baked into each HTML page for resilience without JS.
+## Deploy
+Extract the ZIP and upload its **contents**, including directories and `.nojekyll`, directly into the existing repository root. Overwrite matching files. Commit as `WTVFC Website v0.2 - Approved homepage build`. GitHub Pages: main branch, /(root). Do not configure the official domain yet. Any stale unused v0.1 files are harmless.
 
-Brand palette: apparatus red #A90E19, bright red #CF1928, gold #D9B66A, charcoal #171719, cream #F6F3ED. CSS uses restrained patterned gold type and chrome trim.
+## Editing
+`data/site.json` holds the homepage hero, six feature cards, mission line and release version. Edit text and commit. Images are relative filenames in `assets/images/`; card links are relative internal paths. To add a card, copy a JSON card object and change its fields. The static HTML is a fallback for disabled JavaScript or unavailable JSON; update the matching static text if you need both versions to be identical. Subpage content lives in each page's `index.html`. Shared styling is in `css/site.css`; shared behaviors and JSON loading are in `js/site.js`. The shared header/footer markup is duplicated in each static page to remain usable without JS.
 
-No forms, payment processing, analytics or personal data handling in this version.
+Local preview: `python3 -m http.server 8000` in the extracted directory; open http://localhost:8000. A double-click on index.html also works for the static fallback, but some browsers block local JSON fetches.
+
+## Development safeguards
+Concept crest and photography are AI-generated/cropped from the approved visual mockup, not verified photos of Station 42. Replace with approved real crest and photography before public launch. No fabricated establishment dates, contact details, testimonials, statistics or upcoming event listings are included as facts. Existing bingo schedule is carried forward for review. Donation/payment processing, forms and live feeds are not enabled. Search indexing is discouraged by meta robots; this is not privacy protection and GitHub Pages is publicly reachable. No production domain changes are included.
+
+## Portability
+All internal paths are relative; copy the entire root folder to any static hosting service, whether at domain root or under a subdirectory. Keep file names and directory structure intact. At launch, review metadata, remove development labels and noindex tags, replace concept artwork, verify facts and configure HTTPS/domain/redirects.
