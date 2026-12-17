@@ -11,3 +11,12 @@
 
 /* Admission clarification */
 .admission-details{padding:0 4px 2px;font-size:12.5px;line-height:1.25;color:#382d25}.admission-details p{margin:0 0 4px}.admission-details p:last-child{margin:0}.admission-details strong{color:#790c14}.admission-details.compact p{margin:0 0 3px}.schedule-admission{margin:12px 0;background:#f1e7d5;border:1px solid #d5c5a9;border-radius:7px;padding:4px 10px}.schedule-admission .summary-admission{justify-content:flex-start;gap:6px 20px}
+
+/* v0.9 — compact header, scoped typography overrides */
+.page-banner .bingo-summary {padding:5px 9px; font:13px/1.2 Arial,Helvetica,sans-serif; border-radius:9px;}
+.page-banner .bingo-summary .summary-times > div {padding:2px 2px; font-size:12px; line-height:15px; gap:6px;}
+.page-banner .bingo-summary .summary-times strong {font-size:14px; line-height:15px;}
+.page-banner .bingo-summary .summary-admission {padding:5px 2px 3px; font-size:12px; line-height:14px; gap:2px 8px;}
+.page-banner .bingo-summary .admission-details {padding:0 2px; font:11px/13px Arial,Helvetica,sans-serif;}
+.page-banner .bingo-summary .admission-details p, .page-banner .bingo-summary .admission-details p:last-child {font:inherit; margin:0; padding:0;}
+.page-banner .bingo-summary .admission-details p + p {margin-top:2px;}

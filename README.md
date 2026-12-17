@@ -30,3 +30,6 @@ Compact bingo schedule and admission card in red banner; play order on left, liv
 
 ## v0.8
 Clarifies admission coverage and separately purchased cards in the bingo banner and standalone schedule. All existing game payouts, patterns and live display retained.
+
+## v0.9
+Compact bingo header: explicit scoped typography, reduced row spacing and smaller admission notes. Intermission remains in the paytable.
