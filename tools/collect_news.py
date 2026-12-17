@@ -99,7 +99,9 @@ def run(offline=False,root=ROOT,now=None):
   # Retain regional/state items only for the configured period unless pinned.
   days=c['retention'][a['category']]
   if days is not None and not a.get('pinned') and (dt.date.fromisoformat(today)-dt.date.fromisoformat(a['published'])).days>days:continue
-  published.append({k:v for k,v in a.items() if k in ('id','title','url','source','published','category','summary','incident_date','pinned','expires','related','approved')})
+  im=a.get('image')
+  if not (isinstance(im,dict) and im.get('approved') is True and isinstance(im.get('path'),str) and re.fullmatch(r'assets/images/news/[A-Za-z0-9_-]+\.(?:webp|jpg|jpeg|png)',im['path'],re.I) and (root/im['path']).is_file() and im.get('credit') and im.get('rights')):a.pop('image',None)
+  published.append({k:v for k,v in a.items() if k in ('id','title','url','source','published','category','summary','incident_date','pinned','expires','related','approved','image')})
  status='seed' if offline else 'ok' if reports and all(x['ok'] for x in reports.values()) else 'partial'
  # Only advance displayed timestamp when a source actually succeeds, or on an editorial seed/update.
  updated=today if offline else dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if any(x['ok'] for x in reports.values()) else old.get('updated',today)
